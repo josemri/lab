@@ -16,6 +16,7 @@ A collection of small, self-contained projects exploring different ideas and tec
 | **cube** | ASCII Rubik's Cube simulator with GiiKER smart cube support | Python |
 | **snake** | Terminal-based Snake game | C |
 | **vidTUI** | TUI movie browser and player using TMDB & headless Firefox | Rust |
+| **utils** | small c utls: tui-clock, headphones control, X11 color picker | C |
 
 ## license
 
